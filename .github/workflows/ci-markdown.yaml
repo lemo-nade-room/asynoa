@@ -42,7 +42,7 @@
           "version": "12"
           "install": false
 
-      - "uses": "rvben/rumdl@41e15c580461c971819816143d4e43c636647674" # v0.2.75
+      - "uses": "rvben/rumdl@237760b9734bb27a55594226f9a5aa91eeb33d90" # v0.4.2
         "with":
           "install-only": true
 
